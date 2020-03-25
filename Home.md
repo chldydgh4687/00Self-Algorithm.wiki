@@ -1,6 +1,5 @@
-Welcome to the Algorithm wiki!
+# Welcome to the Algorithm wiki!  
+---
+### This wiki is written to be searched paper by myself.
 
----
-# By Myself Study Algorithm  
----
-- Frame_Stewart algorithm
+- Frame_Stewart algorithm (2003) - related : the multi-peg Tower of Hanoi problem
