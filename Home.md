@@ -1,6 +1,6 @@
 Welcome to the Algorithm wiki!
 
 ---
-# by myself study algorithm  
+# By Myself Study Algorithm  
 ---
 - Frame_Stewart algorithm
