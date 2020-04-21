@@ -12,3 +12,4 @@ This wiki is written to be searched paper by myself.
 - Frame_Stewart algorithm (2003) 
    - related : the multi-peg Tower of Hanoi problem
 - LIS(Longest Increasing Subsequence) : 최대 증가 부분 수열
+- 에라토스테네스의 채 : 소수 찾기
