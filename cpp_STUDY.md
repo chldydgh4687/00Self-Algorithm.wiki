@@ -1,3 +1,22 @@
+### printf
+```c++
+using namespace std;
+int main(){
+  int value = 0;
+  cout << value << "context"; //printf
+  return 0;
+}
+```
+### scanf
+```c++
+using namespace std;
+int main(){
+  int value = 0;
+  cin >> value; //scanf
+  return 0;
+}
+```
+  
 ### vector
 - 동적할당 vector 1d
 
