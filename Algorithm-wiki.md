@@ -1,14 +1,11 @@
-# Welcome to the Algorithm wiki!  
----
-### ABSTRACT
-This wiki is written to be searched paper by myself.  
+# CONTENTS
 
-### 알고리즘 용어
+## 알고리즘 용어
 
 - 그리디 알고리즘
 - DP (Dynamic Programming)
 
-### CONTENTS
+## 알고리즘 공부 및 논문
 - Frame_Stewart algorithm (2003) 
    - related : the multi-peg Tower of Hanoi problem
 - LIS(Longest Increasing Subsequence) : 최대 증가 부분 수열
