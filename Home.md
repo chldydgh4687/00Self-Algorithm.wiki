@@ -1,6 +1,10 @@
 ## CONTENTS
 ### cpp_study
-- vector, sort
+- cin, cout
+- vector
+- sort
+- hashmap
+
 ### 알고리즘 용어
 - DP (Dynamic Programming) : 피보나치 수열
   
