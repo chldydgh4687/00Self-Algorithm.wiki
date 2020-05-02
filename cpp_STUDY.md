@@ -19,6 +19,7 @@ int main(){
 
 ### 범위형 반복문
 ex)
+  
 ```c++
 int fibonacci[] = {0,1,2,3,5,6};
 for (int number: fibonacci)
@@ -32,7 +33,8 @@ for (auto number: fibonacci)
 return 0;
 ```
 
-```
+---
+
 # STL  
 :표준 C++ 라이브러리 (Standard Template Library)  
 :프로그램에 필요한 자료구조와 알고리즘을 Template로 제공하는 라이브러리.  
@@ -44,14 +46,15 @@ return 0;
 ```c++
 vector<int> value_name(size, data);
 ```
-- 동적할당 vector 2d
 
+- 동적할당 vector 2d
 
 ```c++
 vector< vector<int> > value_name(col_size);
 for(i ; i < value_name.size(); i++) 
    value_name[i] = vector<int>(row_size,data); 
 ```
+
 - value_name.push_back(value) : 인덱스 끝에 값 넣기
 - value_name.size() : vector의 길이
 - value_name.begin() : vector 시작 주소
