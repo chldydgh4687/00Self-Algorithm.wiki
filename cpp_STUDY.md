@@ -16,6 +16,22 @@ int main(){
   cin >> value; //scanf
   return 0;
 }
+
+### 범위형 반복문
+ex)
+```c++
+int fibonacci[] = {0,1,2,3,5,6};
+for (int number: fibonacci)
+ std::cout<<number<<'';
+return 0;
+
+//or
+
+for (auto number: fibonacci)
+ std::cout<<number<<'';
+return 0;
+```
+
 ```
 # STL  
 :표준 C++ 라이브러리 (Standard Template Library)  
@@ -60,4 +76,17 @@ sort(value_name.begin(), value_name.end());
 ```c++
 //a~b 범위의 부분정렬
 sort(value_name.begin()+a, value_name.begin()+b);
+```
+
+# 해시맵, 해시테이블
+- 배열의 방번호가 아닌 문자열을 통해서 인덱스의 값을 저장시킬 수 있음. 
+- ordered_map 과 unordered_map 이 있으며 oredered_map 데이터가 많을 경우, 느려지며, unordered_map 순차를 신경쓰지않고 저장이 많은 데이터의 경우 unordered_map을 이용한다.
+  
+### #include <  unordered_map  >
+
+- 선언 : unordered_map<자료형, 자료형> 변수이름;
+ex)
+```c++
+unordered_map<string, int> cons;
+//cons라는 이름을 가진 string(id), int(data)를 저장할 수 있는 테이블
 ```
