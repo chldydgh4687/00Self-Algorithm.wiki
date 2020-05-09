@@ -74,10 +74,15 @@ for(i ; i < value_name.size(); i++)
 
 ### #include <  algorithm  >
 
-- sort(인덱스(시작),인덱스(끝))
+- sort(인덱스(시작),인덱스(끝)) : defualt 오름차순
+
 ```c++
 //ex)
 sort(value_name.begin(), value_name.end());
+# 오름차순
+sort(value_name.begin(), value_name.end(), less<value_type>());
+# 내림차순
+sort(value_name.begin(), value_name.end(), greater<value_type>());
 ```
 이런 식으로 부분정렬 또한 가능하다.
 ```c++
