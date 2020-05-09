@@ -8,7 +8,9 @@ int main(){
   return 0;
 }
 ```
+
 ### scanf
+
 ```c++
 using namespace std;
 int main(){
@@ -16,8 +18,10 @@ int main(){
   cin >> value; //scanf
   return 0;
 }
+```
 
 ### 범위형 반복문
+
 ex)
   
 ```c++
