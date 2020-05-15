@@ -59,6 +59,19 @@ for(i ; i < value_name.size(); i++)
    value_name[i] = vector<int>(row_size,data); 
 ```
 
+```c++
+typdef vector< vector<int> > value_name;
+
+int x,y;
+cin >> x;
+cin >> y;
+value_name arr;
+arr.reserve(y); // malloc 처럼 할당 예약
+for(int i =  0; i < y; i++){
+    arr[i].reserve(x);
+}
+```
+
 - value_name.push_back(value) : 인덱스 끝에 값 넣기
 - value_name.size() : vector의 길이
 - value_name.begin() : vector 시작 주소
