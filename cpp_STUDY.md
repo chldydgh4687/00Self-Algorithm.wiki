@@ -126,3 +126,9 @@ ex)
 unordered_map<string, int> cons;
 //cons라는 이름을 가진 string(id), int(data)를 저장할 수 있는 테이블
 ```
+
+---
+
+# auto
+
+https://dydtjr1128.github.io/cpp/2019/06/04/Cpp-auto.html
