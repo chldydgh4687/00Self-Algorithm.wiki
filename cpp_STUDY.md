@@ -53,11 +53,7 @@ vector<int> value_name(size, data);
 
 - 동적할당 vector 2d
 
-```c++
-vector< vector<int> > value_name(col_size);
-for(i ; i < value_name.size(); i++) 
-   value_name[i] = vector<int>(row_size,data); 
-```
+https://leeeegun.tistory.com/3
 
 ```c++
 typdef vector< vector<int> > value_name;
